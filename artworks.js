@@ -45,6 +45,20 @@ window.ART_COLLECTION_CONFIG = {
       placeholderStyle: "blue"
     },
     {
+      id: "sugijo-01",
+      title: "untitled",
+      artist: "sugijo",
+      year: "year to be confirmed",
+      medium: "Medium to be confirmed",
+      dimensions: "Dimensions to be added",
+      price: null,
+      availability: "contact me for more information",
+      description: "Further details available on enquiry.",
+      image: "assets/images/sugijo.jpg",
+      imageAlt:"Artwork from the collection",
+      placeholderStyle: "neutral"      
+    },
+    {
       id: "bird-01",
       title: "The Bird",
       artist: "johnson",
