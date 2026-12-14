@@ -54,7 +54,7 @@ window.ART_COLLECTION_CONFIG = {
       price: null,
       availability: "contact me for more information",
       description: "Further details available on enquiry.",
-      image: "assets/images/sugijo.jpg",
+      image: "assets/images/sugijo.jpeg",
       imageAlt:"Artwork from the collection",
       placeholderStyle: "neutral"      
     },
